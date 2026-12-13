@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
 const GATE = 120;
 const entry =
-  "My AI coworker praised my worst idea so warmly I almost pitched it live.";
+  "My AI coworker rewrites my passive-aggressive emails and somehow makes me sound like the bigger person.";
 
 const chars = [...entry].length;
 if (chars < 1 || chars > GATE) {
